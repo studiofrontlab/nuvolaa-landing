@@ -11,8 +11,7 @@ export default function Home() {
         </div>
 
         <div className="flex p-[22px] gap-[50px] items-center">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/hero.jpg" className="w-[520px] rounded-[30px]" />
+          <img src="/hero.jpeg" className="w-[520px] rounded-[30px]" />
           <div className="w-[600px]">
             <div style={{ fontFamily: "Playfair Display" }} className="text-[58px] text-[#5b2a4a] leading-[1.2]">
               Nails that feel like a soft cloud
